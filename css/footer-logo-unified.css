@@ -1,0 +1,57 @@
+/* COUGAR unified footer logo — same brand asset and treatment as navbar */
+.footer .footer-brand .nav-logo{
+  display:inline-flex!important;
+  align-items:center!important;
+  gap:0!important;
+  color:#fff!important;
+  text-decoration:none!important;
+  margin-bottom:16px!important;
+}
+.footer .footer-brand .nav-logo-square{
+  width:126px!important;
+  height:62px!important;
+  flex:0 0 126px!important;
+  display:block!important;
+  padding:0!important;
+  margin:0!important;
+  border:0!important;
+  border-radius:0!important;
+  overflow:visible!important;
+  background:transparent!important;
+  box-shadow:none!important;
+}
+.footer .footer-brand .nav-logo-square img{
+  display:block!important;
+  width:100%!important;
+  height:100%!important;
+  max-width:none!important;
+  object-fit:contain!important;
+  object-position:left center!important;
+  background:transparent!important;
+  filter:none!important;
+}
+.footer .footer-brand .nav-logo > span:not(.nav-logo-square){
+  display:none!important;
+}
+/* Neutralize legacy product-only footer logo rules */
+body.product-page .footer .footer-brand .nav-logo-square{
+  width:126px!important;
+  height:62px!important;
+  flex:0 0 126px!important;
+}
+body.product-page .footer .footer-brand .nav-logo-square img{
+  width:100%!important;
+  height:100%!important;
+  max-width:none!important;
+}
+body.product-page .footer .footer-brand .nav-logo > span:last-child{
+  display:none!important;
+}
+@media(max-width:767px){
+  .footer .footer-brand .nav-logo-square,
+  body.product-page .footer .footer-brand .nav-logo-square{
+    width:88px!important;
+    height:46px!important;
+    flex-basis:88px!important;
+  }
+}

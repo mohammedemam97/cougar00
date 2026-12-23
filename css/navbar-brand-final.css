@@ -1,0 +1,202 @@
+/* COUGAR final brand + black desktop navbar */
+.navbar .nav-logo-square,
+body.home-page .navbar .nav-logo-square,
+body:not(.home-page) .navbar .nav-logo-square,
+.simple-commerce-navbar .nav-logo-square,
+.footer .nav-logo-square{
+  background:transparent!important;
+  border:0!important;
+  box-shadow:none!important;
+  border-radius:0!important;
+  overflow:visible!important;
+  padding:0!important;
+}
+.navbar .nav-logo-square img,
+.footer .nav-logo-square img{
+  display:block!important;
+  width:100%!important;
+  height:100%!important;
+  object-fit:contain!important;
+  object-position:center!important;
+  background:transparent!important;
+  filter:none!important;
+}
+
+@media (min-width:768px){
+  .navbar,
+  .navbar.scrolled,
+  .simple-commerce-navbar,
+  body.home-page .navbar,
+  body.home-page .navbar.scrolled,
+  body:not(.home-page) .navbar,
+  body:not(.home-page) .navbar.scrolled,
+  .internal-page .navbar,
+  .internal-page .navbar.scrolled{
+    background:#050505!important;
+    color:#fff!important;
+    border-bottom:1px solid rgba(255,255,255,.10)!important;
+    box-shadow:none!important;
+  }
+
+  .navbar .nav-logo,
+  .navbar .nav-link,
+  .navbar .nav-link:hover,
+  .navbar .nav-link.active,
+  .internal-page .navbar .nav-logo,
+  .internal-page .navbar .nav-link{
+    color:#fff!important;
+  }
+  .navbar .nav-link::after,
+  .internal-page .navbar .nav-link::after{
+    background:#fff!important;
+  }
+  .navbar .nav-cart-btn,
+  .internal-page .navbar .nav-cart-btn{
+    color:#fff!important;
+    background:rgba(255,255,255,.06)!important;
+    border-color:rgba(255,255,255,.22)!important;
+  }
+  .navbar .nav-cart-btn:hover,
+  .internal-page .navbar .nav-cart-btn:hover{
+    background:rgba(255,255,255,.12)!important;
+  }
+  .navbar .cart-count,
+  .internal-page .navbar .cart-count{
+    background:#fff!important;
+    color:#111!important;
+  }
+  .navbar .nav-cta-btn,
+  .internal-page .navbar .nav-cta-btn{
+    background:#fff!important;
+    color:#111!important;
+    border-color:#fff!important;
+  }
+  .navbar .nav-cta-btn:hover,
+  .internal-page .navbar .nav-cta-btn:hover{
+    background:#e9e9e9!important;
+    color:#111!important;
+  }
+  .navbar .nav-logo-square{
+    width:124px!important;
+    height:58px!important;
+    flex:0 0 124px!important;
+  }
+  .footer .nav-logo-square{
+    width:138px!important;
+    height:66px!important;
+  }
+
+  /* Product detail uses its own header markup. */
+  body.product-page > .min-h-screen > header{
+    background:#050505!important;
+    color:#fff!important;
+    border-bottom:1px solid rgba(255,255,255,.10)!important;
+  }
+  body.product-page > .min-h-screen > header a,
+  body.product-page > .min-h-screen > header button,
+  body.product-page > .min-h-screen > header span{
+    color:#fff!important;
+  }
+  body.product-page > .min-h-screen > header .cougar-brand-logo{
+    width:124px!important;
+    height:58px!important;
+    object-fit:contain!important;
+    background:transparent!important;
+  }
+  body.product-page > .min-h-screen > header .cougar-brand-logo + span{
+    display:none!important;
+  }
+}
+
+@media (max-width:767px){
+  .navbar .nav-logo-square,
+  body.home-page .navbar .nav-logo-square,
+  body:not(.home-page) .navbar .nav-logo-square{
+    width:94px!important;
+    height:46px!important;
+    flex:0 0 94px!important;
+    background:transparent!important;
+  }
+}
+
+/* ==========================================================================\n   CANONICAL COUGAR NAVBAR — single component used by every page\n   ========================================================================== */
+.navbar{
+  position:sticky!important;top:0!important;left:0!important;right:0!important;z-index:1200!important;
+  width:100%!important;height:76px!important;background:#050505!important;color:#fff!important;
+  border:0!important;border-bottom:1px solid rgba(255,255,255,.10)!important;box-shadow:none!important;
+}
+.navbar .nav-container{
+  width:min(1460px,calc(100% - 48px))!important;max-width:1460px!important;height:76px!important;margin:0 auto!important;padding:0!important;
+  display:flex!important;align-items:center!important;justify-content:space-between!important;gap:28px!important;
+}
+.navbar .nav-logo{display:flex!important;align-items:center!important;gap:0!important;color:#fff!important;text-decoration:none!important;flex:0 0 auto!important;}
+.navbar .nav-logo-square{width:126px!important;height:62px!important;flex:0 0 126px!important;background:transparent!important;border:0!important;overflow:visible!important;}
+.navbar .nav-logo-square img{width:100%!important;height:100%!important;object-fit:contain!important;background:transparent!important;}
+.navbar .nav-logo>span:not(.nav-logo-square){display:none!important;}
+.navbar .nav-menu{display:flex!important;align-items:center!important;justify-content:center!important;gap:36px!important;list-style:none!important;margin:0!important;padding:0!important;}
+.navbar .nav-menu li{margin:0!important;padding:0!important;}
+.navbar .nav-link{position:relative!important;display:inline-flex!important;align-items:center!important;min-height:76px!important;padding:0!important;color:#fff!important;text-decoration:none!important;font-family:"Open Sans",sans-serif!important;font-size:.93rem!important;font-weight:600!important;letter-spacing:0!important;text-transform:none!important;background:none!important;border:0!important;}
+.navbar .nav-link::after{content:""!important;position:absolute!important;left:0!important;right:100%!important;bottom:19px!important;height:1px!important;background:#fff!important;transition:right .22s ease!important;}
+.navbar .nav-link:hover::after,.navbar .nav-link.active::after{right:0!important;}
+.navbar .nav-actions{display:flex!important;align-items:center!important;gap:12px!important;flex:0 0 auto!important;}
+.navbar .nav-cart-btn{position:relative!important;width:46px!important;height:46px!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;color:#fff!important;background:rgba(255,255,255,.03)!important;border:1px solid rgba(255,255,255,.28)!important;text-decoration:none!important;}
+.navbar .nav-cart-btn i{font-size:1rem!important;}
+.navbar .cart-count{position:absolute!important;top:-7px!important;right:-7px!important;min-width:18px!important;height:18px!important;padding:0 4px!important;border-radius:999px!important;display:flex!important;align-items:center!important;justify-content:center!important;background:#fff!important;color:#111!important;font-size:.67rem!important;font-weight:800!important;line-height:1!important;}
+.navbar .nav-cta-btn{height:46px!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:9px!important;padding:0 22px!important;background:#fff!important;color:#111!important;border:1px solid #fff!important;text-decoration:none!important;font-family:"Oswald",sans-serif!important;font-size:.72rem!important;font-weight:600!important;letter-spacing:.16em!important;text-transform:uppercase!important;}
+.navbar .hamburger{display:none!important;width:42px!important;height:42px!important;align-items:center!important;justify-content:center!important;flex-direction:column!important;gap:5px!important;border:1px solid rgba(255,255,255,.22)!important;background:rgba(255,255,255,.04)!important;color:#fff!important;padding:0!important;}
+.navbar .hamburger span{display:block!important;width:20px!important;height:2px!important;background:#fff!important;transition:.22s ease!important;}
+
+/* Product detail: remove all legacy special-header spacing/rules. */
+body.product-page>.min-h-screen>header{display:none!important;}
+body.product-page #product-detail-main{padding-top:0!important;}
+
+@media(max-width:767px){
+  .navbar{height:60px!important;position:sticky!important;}
+  .navbar .nav-container{width:calc(100% - 20px)!important;height:60px!important;gap:8px!important;}
+  .navbar .nav-logo-square{width:88px!important;height:46px!important;flex-basis:88px!important;}
+  .navbar .nav-cta-btn{display:none!important;}
+  .navbar .nav-cart-btn{width:40px!important;height:40px!important;}
+  .navbar .hamburger{display:flex!important;width:40px!important;height:40px!important;}
+  .navbar .nav-menu{
+    position:fixed!important;top:68px!important;left:10px!important;right:10px!important;z-index:1201!important;
+    display:flex!important;flex-direction:column!important;align-items:stretch!important;justify-content:flex-start!important;gap:0!important;
+    padding:68px 18px 18px!important;margin:0!important;min-height:420px!important;
+    background:linear-gradient(rgba(7,10,13,.75),rgba(7,10,13,.88)),url('../assets/images/pages/about-banner.jpg') center/cover no-repeat!important;
+    border:1px solid rgba(255,255,255,.14)!important;border-radius:16px!important;box-shadow:0 26px 70px rgba(0,0,0,.42)!important;
+    -webkit-backdrop-filter:blur(18px)!important;backdrop-filter:blur(18px)!important;
+    opacity:0!important;visibility:hidden!important;pointer-events:none!important;transform:translateY(-10px) scale(.985)!important;transition:.25s ease!important;
+  }
+  .navbar .nav-menu.active{opacity:1!important;visibility:visible!important;pointer-events:auto!important;transform:none!important;}
+  .navbar .nav-menu::before{content:"COUGAR"!important;position:absolute!important;top:24px!important;left:22px!important;color:#fff!important;font-family:"Oswald",sans-serif!important;font-size:1rem!important;font-weight:600!important;letter-spacing:.16em!important;}
+  .navbar .nav-menu li{width:100%!important;}
+  .navbar .nav-link{width:100%!important;min-height:50px!important;color:#fff!important;border-bottom:1px solid rgba(255,255,255,.10)!important;font-family:"Open Sans",sans-serif!important;font-size:.9rem!important;font-weight:500!important;letter-spacing:0!important;text-transform:none!important;}
+  .navbar .nav-link::after{display:none!important;}
+  .navbar .hamburger.active span:nth-child(1){transform:translateY(7px) rotate(45deg)!important;}
+  .navbar .hamburger.active span:nth-child(2){opacity:0!important;}
+  .navbar .hamburger.active span:nth-child(3){transform:translateY(-7px) rotate(-45deg)!important;}
+}
+
+/* ========================================================================== 
+   RELEASE 20260909-08 — HOME DESKTOP TRANSPARENT NAVBAR RESTORE
+   Home desktop overlays the hero transparently, then becomes black on scroll.
+   Internal pages remain black from the start.
+   ========================================================================== */
+@media (min-width:768px){
+  body.home-page .navbar{
+    position:fixed!important;
+    top:0!important;
+    left:0!important;
+    right:0!important;
+    background:transparent!important;
+    border-bottom-color:transparent!important;
+    box-shadow:none!important;
+    -webkit-backdrop-filter:none!important;
+    backdrop-filter:none!important;
+  }
+  body.home-page .navbar.scrolled{
+    background:#050505!important;
+    border-bottom-color:rgba(255,255,255,.10)!important;
+    -webkit-backdrop-filter:blur(14px)!important;
+    backdrop-filter:blur(14px)!important;
+  }
+}
