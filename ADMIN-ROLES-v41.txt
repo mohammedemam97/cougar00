@@ -1,0 +1,16 @@
+COUGAR ADMIN ROLES - v41
+
+Full Administrator:
+  Username: Emam97
+  Access: Dashboard, Orders, Products, Settings, Delete Products
+
+Product Editor:
+  Username: Moustafa87
+  Access: Products only - Add and Edit Products
+  No access: Dashboard analytics, Orders, Settings, Product Delete
+
+EXISTING DATABASE:
+Import database-product-editor-role-v41.sql ONCE in phpMyAdmin.
+
+NEW DATABASE:
+Import database.sql only. Roles are already included.

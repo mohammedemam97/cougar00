@@ -1,0 +1,32 @@
+COUGAR Electronics - Fresh Database Install v20260915-39
+
+THIS PACKAGE IS FOR A NEW / EMPTY DATABASE.
+
+1) In Hostinger hPanel -> Databases -> Management, create a new MySQL database and MySQL user.
+2) Open phpMyAdmin for that NEW database.
+3) Import ONLY: database.sql
+4) In public_html/config.php set:
+   host = localhost
+   name = YOUR NEW DATABASE NAME
+   user = YOUR NEW MYSQL USER
+   pass = YOUR NEW MYSQL PASSWORD
+5) Keep site_url as:
+   https://cougar.moustafasalama.com
+6) Upload the CONTENTS of public_html into the website public_html folder.
+7) Verify the catalog API in your browser:
+   https://cougar.moustafasalama.com/api/catalog.js.php
+   It must begin with: window.PRODUCTS = [
+   and contain 64 products.
+8) Admin login:
+   https://cougar.moustafasalama.com/admin/login.php
+   Username: Emam97
+   Password: Emam@97
+   Change this password after first login.
+
+IMPORTANT
+- Storefront and Admin Dashboard now read/write the SAME MySQL products table.
+- There is no static product fallback.
+- database.sql contains 64 products: 32 Laptops, 16 Mobiles, 16 Accessories.
+- Tax is 0%. Currency is AED.
+- Do not import the old v35/v37 update SQL files into this new database.
+- Do not overwrite a working config.php later unless you re-enter your DB and Network International credentials.
