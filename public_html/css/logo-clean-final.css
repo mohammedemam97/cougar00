@@ -1,0 +1,42 @@
+/* COUGAR FINAL CLEAN LOGO — v20260909-15
+   One transparent asset and one treatment for every navbar/footer. */
+.navbar .nav-logo,
+.footer .nav-logo,
+.simple-commerce-navbar .nav-logo{
+  display:inline-flex!important;align-items:center!important;gap:0!important;
+  background:transparent!important;border:0!important;box-shadow:none!important;
+}
+.navbar .nav-logo-square,
+.footer .nav-logo-square,
+.simple-commerce-navbar .nav-logo-square,
+body.home-page .navbar .nav-logo-square,
+body:not(.home-page) .navbar .nav-logo-square,
+body.product-page .navbar .nav-logo-square{
+  display:block!important;
+  width:128px!important;height:64px!important;flex:0 0 128px!important;
+  padding:0!important;margin:0!important;
+  background:transparent!important;border:0!important;border-radius:0!important;
+  box-shadow:none!important;outline:0!important;overflow:visible!important;
+}
+.navbar .nav-logo-square img,
+.footer .nav-logo-square img,
+.simple-commerce-navbar .nav-logo-square img,
+body.product-page .navbar .nav-logo-square img{
+  display:block!important;width:100%!important;height:100%!important;max-width:none!important;
+  object-fit:contain!important;object-position:center!important;
+  background:transparent!important;border:0!important;border-radius:0!important;
+  box-shadow:none!important;filter:none!important;opacity:1!important;mix-blend-mode:normal!important;
+}
+.navbar .nav-logo>span:not(.nav-logo-square),
+.footer .nav-logo>span:not(.nav-logo-square),
+.simple-commerce-navbar .nav-logo>span:not(.nav-logo-square){display:none!important;}
+.footer .nav-logo-square{width:128px!important;height:64px!important;flex-basis:128px!important;}
+@media(max-width:767px){
+  .navbar .nav-logo-square,
+  .footer .nav-logo-square,
+  .simple-commerce-navbar .nav-logo-square,
+  body.home-page .navbar .nav-logo-square,
+  body:not(.home-page) .navbar .nav-logo-square{
+    width:92px!important;height:48px!important;flex-basis:92px!important;
+  }
+}

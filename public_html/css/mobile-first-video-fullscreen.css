@@ -1,0 +1,34 @@
+/* COUGAR mobile first Home video fullscreen — v20260910-25 */
+@media (max-width: 768px) {
+  body.home-page .home-video-section {
+    width: 100% !important;
+    height: 100vh !important;
+    height: 100svh !important;
+    min-height: 100vh !important;
+    min-height: 100svh !important;
+    max-height: none !important;
+    aspect-ratio: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+    background: #000 !important;
+    position: relative !important;
+  }
+
+  body.home-page .home-video-section .home-video-frame {
+    position: absolute !important;
+    inset: 0 !important;
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    min-height: 100% !important;
+    max-height: none !important;
+    aspect-ratio: auto !important;
+    object-fit: cover !important;
+    object-position: center center !important;
+    border: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #000 !important;
+  }
+}

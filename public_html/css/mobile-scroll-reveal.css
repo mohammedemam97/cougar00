@@ -1,0 +1,33 @@
+/* COUGAR mobile scroll reveal — v20260910-26
+   Lightweight only: opacity + transform, driven by IntersectionObserver. */
+@media (max-width: 767px) and (prefers-reduced-motion: no-preference) {
+  body.home-page .mobile-scroll-reveal {
+    opacity: 0;
+    transform: translate3d(0, 18px, 0);
+    transition:
+      opacity 520ms cubic-bezier(.22,.61,.36,1),
+      transform 520ms cubic-bezier(.22,.61,.36,1);
+    transition-delay: var(--reveal-delay, 0ms);
+    will-change: opacity, transform;
+  }
+
+  body.home-page .mobile-scroll-reveal.is-visible {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+
+  /* Keep the fullscreen hero itself immediate; animation starts after it. */
+  body.home-page .hero-reference-style.mobile-scroll-reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.home-page .mobile-scroll-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}

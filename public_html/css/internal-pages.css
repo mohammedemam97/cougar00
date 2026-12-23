@@ -1,0 +1,98 @@
+/* COUGAR internal pages: About, Contact, Privacy */
+.internal-page{background:#fafafa;color:#151515}
+.internal-page .navbar{position:sticky!important;top:0!important;background:rgba(250,250,250,.96)!important;border-bottom:1px solid #e1e1e1!important;color:#151515!important}
+.internal-page .navbar .nav-logo,.internal-page .navbar .nav-link{color:#151515!important}
+.internal-page .navbar .nav-link::after{background:#151515!important}
+.internal-page .navbar .nav-cart-btn{color:#151515!important;border-color:#dedede!important;background:#fff!important}
+.internal-page .navbar .cart-count{background:#151515!important;color:#fff!important}
+.internal-page .navbar .nav-cta-btn{background:#151515!important;color:#fff!important;border-color:#151515!important}
+
+.inner-hero{position:relative;min-height:420px;height:52vh;max-height:560px;overflow:hidden;background:#0c0c0c;border-bottom:1px solid #222;isolation:isolate}
+.inner-hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.78) contrast(1.08) brightness(.7);z-index:-2}
+.inner-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.74),rgba(0,0,0,.30) 60%,rgba(0,0,0,.46)),linear-gradient(180deg,rgba(0,0,0,.08),rgba(0,0,0,.44));z-index:-1}
+.inner-hero-content{width:min(1280px,calc(100% - 40px));height:100%;margin:auto;display:flex;flex-direction:column;justify-content:flex-end;padding:0 0 64px;color:#fff}
+.inner-hero-kicker{font-family:"Oswald",sans-serif;font-size:.72rem;font-weight:500;letter-spacing:.28em;text-transform:uppercase;margin-bottom:15px;color:rgba(255,255,255,.78)}
+.inner-hero h1{font-family:"Oswald",sans-serif;font-size:clamp(3.5rem,7vw,7rem);font-weight:600;line-height:.9;letter-spacing:-.035em;text-transform:uppercase;margin:0;max-width:900px}
+.inner-hero p{max-width:650px;margin:20px 0 0;font-size:1rem;line-height:1.75;color:rgba(255,255,255,.8)}
+
+.inner-section{padding:88px 0;border-bottom:1px solid #e1e1e1}
+.inner-wrap{width:min(1280px,calc(100% - 40px));margin:auto}
+.inner-eyebrow{font-family:"Oswald",sans-serif;font-size:.72rem;font-weight:500;letter-spacing:.23em;text-transform:uppercase;color:#666;margin-bottom:15px}
+.inner-title{font-family:"Oswald",sans-serif;font-size:clamp(2.4rem,4vw,4.3rem);line-height:.96;letter-spacing:-.03em;text-transform:uppercase;margin:0 0 24px}
+.inner-copy{font-size:1rem;line-height:1.9;color:#555;max-width:760px}
+.inner-copy p+p{margin-top:18px}
+.inner-grid-2{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(360px,.95fr);gap:70px;align-items:start}
+.inner-rule{border-top:2px solid #151515;padding-top:28px}
+
+.value-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#dedede;border:1px solid #dedede;margin-top:48px}
+.value-card{background:#fff;padding:34px 28px;min-height:220px}
+.value-card i{font-size:1.4rem;margin-bottom:26px}
+.value-card h3{font-family:"Oswald",sans-serif;font-size:1.3rem;text-transform:uppercase;letter-spacing:.02em;margin:0 0 12px}
+.value-card p{font-size:.92rem;line-height:1.7;color:#666;margin:0}
+
+.about-statement{background:#151515;color:#fff;padding:92px 0}
+.about-statement blockquote{font-family:"Oswald",sans-serif;font-size:clamp(2.5rem,5vw,5.2rem);line-height:1.03;letter-spacing:-.03em;text-transform:uppercase;max-width:1080px;margin:0}
+.about-statement p{margin-top:28px;color:#aaa;max-width:640px;line-height:1.8}
+
+.contact-layout{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:70px;align-items:start}
+.contact-methods{display:grid;gap:1px;background:#dedede;border:1px solid #dedede}
+.contact-method{background:#fff;padding:28px;display:grid;grid-template-columns:46px 1fr;gap:18px;align-items:start}
+.contact-method-icon{width:46px;height:46px;border:1px solid #ddd;display:grid;place-items:center}
+.contact-method h3{font-family:"Oswald",sans-serif;text-transform:uppercase;font-size:1.05rem;letter-spacing:.04em;margin:0 0 6px}
+.contact-method p,.contact-method a{color:#666;font-size:.92rem;line-height:1.6}
+.contact-form{background:#fff;border:1px solid #dedede;padding:36px}
+.contact-form-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.contact-field{display:flex;flex-direction:column;gap:8px}
+.contact-field.full{grid-column:1/-1}
+.contact-field label{font-family:"Oswald",sans-serif;font-size:.72rem;letter-spacing:.15em;text-transform:uppercase;color:#555}
+.contact-field input,.contact-field textarea,.contact-field select{width:100%;border:1px solid #d9d9d9;background:#fafafa;padding:14px 15px;color:#151515;outline:none;border-radius:0}
+.contact-field textarea{min-height:150px;resize:vertical}
+.contact-field input:focus,.contact-field textarea:focus,.contact-field select:focus{border-color:#151515}
+.contact-submit{margin-top:20px;min-height:50px;padding:0 28px;border:1px solid #151515;background:#151515;color:#fff;font-family:"Oswald",sans-serif;font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;cursor:pointer}
+.contact-submit:hover{background:#333}
+.contact-note{font-size:.82rem;color:#777;line-height:1.6;margin-top:12px}
+
+.policy-layout{display:grid;grid-template-columns:260px minmax(0,760px);gap:70px;align-items:start;justify-content:center}
+.policy-nav{position:sticky;top:96px;border-top:2px solid #151515;padding-top:20px}
+.policy-nav a{display:block;padding:10px 0;border-bottom:1px solid #e1e1e1;color:#666;font-size:.88rem}
+.policy-nav a:hover{color:#151515}
+.policy-copy section{padding:0 0 42px;margin:0 0 42px;border-bottom:1px solid #e1e1e1}
+.policy-copy section:last-child{border-bottom:0;margin-bottom:0}
+.policy-copy h2{font-family:"Oswald",sans-serif;font-size:1.75rem;text-transform:uppercase;letter-spacing:.01em;margin:0 0 18px}
+.policy-copy p,.policy-copy li{font-size:.96rem;line-height:1.85;color:#555}
+.policy-copy ul{padding-left:20px;margin-top:14px}
+.policy-copy li{list-style:disc;margin:7px 0}
+.policy-updated{display:inline-block;border:1px solid #d8d8d8;background:#fff;padding:8px 12px;font-size:.78rem;color:#666;margin-top:22px}
+
+.internal-page .footer .footer-links a.active{color:#fff;text-decoration:underline;text-underline-offset:4px}
+
+@media(max-width:900px){
+  .inner-grid-2,.contact-layout{grid-template-columns:1fr;gap:46px}
+  .value-grid{grid-template-columns:repeat(2,1fr)}
+  .policy-layout{grid-template-columns:1fr;gap:32px}
+  .policy-nav{position:static;display:grid;grid-template-columns:repeat(2,1fr);gap:0 18px;border-top:2px solid #151515}
+}
+@media(max-width:767px){
+  .inner-hero{height:390px;min-height:390px}
+  .inner-hero-content{width:calc(100% - 32px);padding-bottom:42px}
+  .inner-hero h1{font-size:clamp(3rem,15vw,4.7rem)}
+  .inner-hero p{font-size:.9rem;line-height:1.65}
+  .inner-section{padding:62px 0}
+  .inner-wrap{width:calc(100% - 32px)}
+  .value-grid{grid-template-columns:1fr}
+  .value-card{min-height:0}
+  .about-statement{padding:64px 0}
+  .contact-form{padding:24px 18px}
+  .contact-form-grid{grid-template-columns:1fr}
+  .contact-field.full{grid-column:auto}
+  .policy-nav{grid-template-columns:1fr}
+}
+
+
+/* Contact action links */
+.contact-action-link{margin-top:12px!important;display:inline-flex!important;align-items:center!important;gap:10px!important;width:max-content!important;color:#111!important;font-family:"Oswald",sans-serif!important;font-size:.78rem!important;font-weight:600!important;letter-spacing:.12em!important;text-transform:uppercase!important;text-decoration:none!important;border-bottom:1px solid #111!important;padding-bottom:4px!important;transition:gap .2s ease,opacity .2s ease!important}
+.contact-action-link:hover{gap:14px!important;opacity:.65!important}
+.contact-method p{margin:0!important;color:#666!important}
+.contact-method[hidden]{display:none!important}
+
+.contact-action-link.is-disabled{opacity:.38!important;cursor:not-allowed!important;pointer-events:auto!important;border-bottom-color:#aaa!important}

@@ -1,0 +1,293 @@
+/* COUGAR mobile radial navigation — v20260912-29
+   Mobile-only. Desktop navbar remains untouched. */
+@media (max-width: 767px) {
+  body.menu-open {
+    overflow: hidden !important;
+    overscroll-behavior: none !important;
+    touch-action: none;
+  }
+
+  .mobile-menu-backdrop {
+    position: fixed !important;
+    inset: 0 !important;
+    z-index: 1199 !important;
+    background: rgba(0, 0, 0, .72) !important;
+    -webkit-backdrop-filter: blur(12px) !important;
+    backdrop-filter: blur(12px) !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+    transition: opacity .24s ease, visibility .24s ease !important;
+  }
+
+  body.menu-open .mobile-menu-backdrop {
+    opacity: 1 !important;
+    visibility: visible !important;
+    pointer-events: auto !important;
+  }
+
+  /* Full-height menu canvas below the fixed mobile navbar. */
+  .navbar .nav-menu {
+    --menu-glow: rgba(116, 181, 255, .72);
+    --menu-line: rgba(181, 214, 245, .30);
+    --menu-surface: rgba(10, 14, 18, .84);
+    position: fixed !important;
+    top: 60px !important;
+    left: 0 !important;
+    right: 0 !important;
+    bottom: 0 !important;
+    width: 100% !important;
+    height: calc(100dvh - 60px) !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    display: block !important;
+    overflow: hidden !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    background:
+      radial-gradient(circle at 50% 47%, transparent 0 119px, rgba(139, 190, 234, .20) 120px 121px, transparent 122px 100%),
+      linear-gradient(180deg, rgba(5, 7, 9, .88), rgba(5, 7, 9, .95)),
+      url('../assets/images/mobile-hero.jpg') center / cover no-repeat !important;
+    -webkit-backdrop-filter: blur(18px) saturate(.9) !important;
+    backdrop-filter: blur(18px) saturate(.9) !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+    transform: none !important;
+    transition: opacity .24s ease, visibility .24s ease !important;
+  }
+
+  .navbar .nav-menu.active {
+    opacity: 1 !important;
+    visibility: visible !important;
+    pointer-events: auto !important;
+  }
+
+  /* Center COUGAR medallion. */
+  .navbar .nav-menu::before {
+    content: '' !important;
+    position: absolute !important;
+    left: 50% !important;
+    top: 47% !important;
+    width: 112px !important;
+    height: 112px !important;
+    transform: translate(-50%, -50%) !important;
+    border-radius: 50% !important;
+    border: 1px solid rgba(197, 220, 239, .46) !important;
+    background:
+      radial-gradient(circle at 50% 42%, rgba(255,255,255,.10), rgba(255,255,255,.015) 60%, rgba(0,0,0,.20) 100%),
+      url('../assets/images/cougar-logo-clean.png') center / 78% auto no-repeat !important;
+    box-shadow:
+      0 0 0 7px rgba(255,255,255,.018),
+      0 0 28px rgba(87, 154, 214, .22),
+      inset 0 0 28px rgba(255,255,255,.035) !important;
+    z-index: 1 !important;
+  }
+
+  .navbar .nav-menu::after {
+    content: 'POWER MEETS PRECISION' !important;
+    position: absolute !important;
+    left: 50% !important;
+    bottom: max(26px, env(safe-area-inset-bottom)) !important;
+    transform: translateX(-50%) !important;
+    width: max-content !important;
+    color: rgba(255,255,255,.56) !important;
+    font-family: 'Oswald', sans-serif !important;
+    font-size: .60rem !important;
+    font-weight: 500 !important;
+    letter-spacing: .28em !important;
+    text-transform: uppercase !important;
+  }
+
+  .navbar .nav-menu li {
+    position: absolute !important;
+    width: 86px !important;
+    height: 86px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    opacity: 0 !important;
+    transform: translate(-50%, -50%) scale(.82) !important;
+    transition: opacity .24s ease, transform .28s cubic-bezier(.2,.8,.2,1) !important;
+    z-index: 2 !important;
+  }
+
+  .navbar .nav-menu.active li {
+    opacity: 1 !important;
+    transform: translate(-50%, -50%) scale(1) !important;
+  }
+
+  .navbar .nav-menu.active li:nth-child(1) { transition-delay: .03s !important; }
+  .navbar .nav-menu.active li:nth-child(2) { transition-delay: .06s !important; }
+  .navbar .nav-menu.active li:nth-child(3) { transition-delay: .09s !important; }
+  .navbar .nav-menu.active li:nth-child(4) { transition-delay: .12s !important; }
+  .navbar .nav-menu.active li:nth-child(5) { transition-delay: .15s !important; }
+  .navbar .nav-menu.active li:nth-child(6) { transition-delay: .18s !important; }
+
+  /* Six orbit points around the center. */
+  .navbar .nav-menu li:nth-child(1) { left: 50% !important; top: 22% !important; }
+  .navbar .nav-menu li:nth-child(2) { left: 78% !important; top: 38% !important; }
+  .navbar .nav-menu li:nth-child(3) { left: 78% !important; top: 62% !important; }
+  .navbar .nav-menu li:nth-child(4) { left: 50% !important; top: 75% !important; }
+  .navbar .nav-menu li:nth-child(5) { left: 22% !important; top: 62% !important; }
+  .navbar .nav-menu li:nth-child(6) { left: 22% !important; top: 38% !important; }
+
+  .navbar .nav-menu .nav-link {
+    width: 86px !important;
+    height: 86px !important;
+    min-height: 86px !important;
+    padding: 10px 4px 8px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 7px !important;
+    color: rgba(255,255,255,.91) !important;
+    background: radial-gradient(circle at 50% 35%, rgba(255,255,255,.11), rgba(255,255,255,.035) 62%, rgba(0,0,0,.18)) !important;
+    border: 1px solid rgba(202, 222, 238, .38) !important;
+    border-radius: 50% !important;
+    box-shadow:
+      0 8px 24px rgba(0,0,0,.28),
+      inset 0 0 24px rgba(255,255,255,.025) !important;
+    font-family: 'Open Sans', sans-serif !important;
+    font-size: .70rem !important;
+    font-weight: 600 !important;
+    line-height: 1.1 !important;
+    text-align: center !important;
+    text-transform: none !important;
+    letter-spacing: 0 !important;
+    white-space: nowrap !important;
+    transition: border-color .2s ease, box-shadow .2s ease, background .2s ease, transform .2s ease !important;
+  }
+
+  .navbar .nav-menu .nav-link::before {
+    display: block !important;
+    font-family: 'Font Awesome 6 Free' !important;
+    font-weight: 900 !important;
+    font-size: 1.12rem !important;
+    line-height: 1 !important;
+    color: #f6f8fa !important;
+    text-rendering: auto !important;
+    -webkit-font-smoothing: antialiased !important;
+  }
+
+  .navbar .nav-menu li:nth-child(1) .nav-link::before { content: '\f015' !important; }
+  .navbar .nav-menu li:nth-child(2) .nav-link::before { content: '\f109' !important; }
+  .navbar .nav-menu li:nth-child(3) .nav-link::before { content: '\f3cd' !important; }
+  .navbar .nav-menu li:nth-child(4) .nav-link::before { content: '\f025' !important; }
+  .navbar .nav-menu li:nth-child(5) .nav-link::before { content: '\f05a' !important; }
+  .navbar .nav-menu li:nth-child(6) .nav-link::before { content: '\f0e0' !important; }
+
+  .navbar .nav-menu .nav-link::after { display: none !important; }
+
+  .navbar .nav-menu .nav-link:hover,
+  .navbar .nav-menu .nav-link:focus-visible,
+  .navbar .nav-menu .nav-link.active {
+    color: #fff !important;
+    border-color: rgba(161, 205, 243, .88) !important;
+    background: radial-gradient(circle at 50% 35%, rgba(150,198,239,.20), rgba(255,255,255,.045) 64%, rgba(0,0,0,.17)) !important;
+    box-shadow:
+      0 0 0 4px rgba(117, 181, 235, .07),
+      0 0 22px rgba(79, 151, 214, .24),
+      inset 0 0 25px rgba(136, 192, 241, .08) !important;
+    transform: translateY(-1px) !important;
+  }
+
+  /* Keep the navbar controls above the overlay and make the hamburger a clear close control. */
+  body.menu-open .navbar,
+  body.menu-open .navbar .nav-container,
+  body.menu-open .navbar .nav-actions,
+  body.menu-open .navbar .hamburger {
+    z-index: 1300 !important;
+  }
+
+  body.menu-open .navbar .nav-logo,
+  body.menu-open .navbar .nav-cart-btn {
+    pointer-events: none !important;
+  }
+
+  body.menu-open .navbar .hamburger {
+    background: rgba(255,255,255,.07) !important;
+    border-color: rgba(255,255,255,.34) !important;
+    box-shadow: 0 8px 24px rgba(0,0,0,.24) !important;
+  }
+
+  /* Compact phones / Safari viewport. */
+  @media (max-width: 390px), (max-height: 690px) {
+    .navbar .nav-menu li,
+    .navbar .nav-menu .nav-link {
+      width: 76px !important;
+      height: 76px !important;
+      min-height: 76px !important;
+    }
+    .navbar .nav-menu::before {
+      width: 98px !important;
+      height: 98px !important;
+    }
+    .navbar .nav-menu li:nth-child(1) { top: 20% !important; }
+    .navbar .nav-menu li:nth-child(2) { top: 36% !important; }
+    .navbar .nav-menu li:nth-child(3) { top: 60% !important; }
+    .navbar .nav-menu li:nth-child(4) { top: 74% !important; }
+    .navbar .nav-menu li:nth-child(5) { top: 60% !important; }
+    .navbar .nav-menu li:nth-child(6) { top: 36% !important; }
+    .navbar .nav-menu .nav-link { font-size: .64rem !important; }
+    .navbar .nav-menu .nav-link::before { font-size: 1rem !important; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .navbar .nav-menu,
+    .navbar .nav-menu li,
+    .mobile-menu-backdrop {
+      transition: none !important;
+    }
+  }
+}
+
+/* Smooth mobile navigation handoff — v20260912-30 */
+@media (max-width: 767px) {
+  /* Cover the very first paint briefly so the next page never appears half-rendered. */
+  body::after {
+    content: '';
+    position: fixed;
+    inset: 0;
+    z-index: 2147483000;
+    background: #050709;
+    pointer-events: none;
+    opacity: 0;
+    animation: cougarPageReveal .22s ease-out both;
+  }
+
+  @keyframes cougarPageReveal {
+    0% { opacity: 1; }
+    55% { opacity: .22; }
+    100% { opacity: 0; visibility: hidden; }
+  }
+
+  /* On navigation, do NOT collapse the radial buttons one-by-one. */
+  body.menu-navigating .navbar .nav-menu,
+  body.menu-navigating .navbar .nav-menu.active,
+  body.menu-navigating .navbar .nav-menu li,
+  body.menu-navigating .navbar .nav-menu.active li,
+  body.menu-navigating .mobile-menu-backdrop {
+    transition: none !important;
+  }
+
+  body.menu-navigating .navbar .nav-menu {
+    opacity: 1 !important;
+    visibility: visible !important;
+    pointer-events: none !important;
+  }
+
+  body.menu-navigating .navbar .nav-menu li {
+    opacity: 1 !important;
+    transform: translate(-50%, -50%) scale(1) !important;
+  }
+
+  .navbar .nav-menu .nav-link.nav-link-committing {
+    border-color: rgba(190, 218, 240, .82) !important;
+    background: radial-gradient(circle at 50% 35%, rgba(170,205,232,.16), rgba(255,255,255,.05) 64%, rgba(0,0,0,.18)) !important;
+    box-shadow: 0 0 0 3px rgba(125,177,219,.06), 0 0 18px rgba(98,157,205,.18), inset 0 0 22px rgba(170,205,232,.06) !important;
+    transform: scale(.985) !important;
+  }
+}

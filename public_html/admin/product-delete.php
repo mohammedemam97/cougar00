@@ -1,0 +1,2 @@
+<?php
+require_once __DIR__ . '/../inc/auth.php'; require_full_admin(); if($_SERVER['REQUEST_METHOD']!=='POST'){http_response_code(405);exit;} verify_csrf(); $id=(int)($_GET['id']??$_POST['id']??0); if(!$id && isset($_SERVER['HTTP_REFERER']) && preg_match('/[?&]id=(\d+)/',$_SERVER['HTTP_REFERER'],$m))$id=(int)$m[1]; if($id){db()->prepare('DELETE FROM products WHERE id=?')->execute([$id]);} header('Location: products.php');
