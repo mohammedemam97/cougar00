@@ -1,7 +1,0 @@
-User-agent: *
-Allow: /
-Disallow: /admin/
-Disallow: /cart.html
-Disallow: /checkout.html
-
-Sitemap: https://cougar.moustafasalama.com/sitemap.xml
